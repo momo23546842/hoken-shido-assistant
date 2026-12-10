@@ -8,9 +8,12 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "vitest run --passWithNoTests"
+    "test": "vitest run --passWithNoTests",
+    "eval:extraction": "node --env-file=.env scripts/eval-extraction.ts"
   },
   "dependencies": {
+    "@ai-sdk/groq": "^4.0.94",
+    "ai": "^7.1.4",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
