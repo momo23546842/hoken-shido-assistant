@@ -35,3 +35,6 @@ next-env.d.ts
 
 # Vercel など
 .vercel
+
+# 証明書の鍵
+*.pem
