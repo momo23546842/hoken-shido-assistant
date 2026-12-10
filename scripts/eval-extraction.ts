@@ -8,8 +8,8 @@ import type { ExtractedItem } from "../lib/ai/schemas.ts";
 import { parseCsvWithHeader } from "../lib/eval/csv.ts";
 import { compareCase, expectedItemsSchema, summarize, type CaseResult } from "../lib/eval/compare.ts";
 
-// 無料枠の回数制限にかからないよう、1件ごとに少し待つ
-const WAIT_MS = 3000;
+// 無料枠の回数制限（1分に8000トークン）にかからないよう、1件ごとに25秒待つ
+const WAIT_MS = 25000;
 const wait = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 const percent = (n: number, total: number) => (total === 0 ? "-" : `${Math.round((n / total) * 100)}%`);
 
