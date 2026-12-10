@@ -4,6 +4,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { extractFromMemo } from "../lib/ai/extract.ts";
+import type { ExtractedItem } from "../lib/ai/schemas.ts";
 import { parseCsvWithHeader } from "../lib/eval/csv.ts";
 import { compareCase, expectedItemsSchema, summarize, type CaseResult } from "../lib/eval/compare.ts";
 
@@ -20,18 +21,25 @@ async function main() {
 
   const csv = await readFile(path.join(process.cwd(), "eval", "cases.csv"), "utf-8");
   const cases = parseCsvWithHeader(csv);
-  const results: (CaseResult & { caseId: string; memo: string; error: string | null })[] = [];
+  // aiItems：AIが返した答えを全部残す（余計に読み取った項目の中身も、あとで見直せるように）
+  const results: (CaseResult & { caseId: string; memo: string; error: string | null; aiItems: ExtractedItem[] })[] = [];
 
   for (const row of cases) {
     const expected = expectedItemsSchema.parse(JSON.parse(row.expected_json));
     try {
       const output = await extractFromMemo(row.memo, modelId);
-      results.push({ caseId: row.case_id, memo: row.memo, error: null, ...compareCase(expected, output.items) });
+      results.push({
+        caseId: row.case_id,
+        memo: row.memo,
+        error: null,
+        aiItems: output.items,
+        ...compareCase(expected, output.items),
+      });
       console.log(`${row.case_id}: OK`);
     } catch (error) {
       // 失敗した例も記録に残し、正解0として数える（握りつぶさない）
       const message = error instanceof Error ? error.message : String(error);
-      results.push({ caseId: row.case_id, memo: row.memo, error: message, ...compareCase(expected, []) });
+      results.push({ caseId: row.case_id, memo: row.memo, error: message, aiItems: [], ...compareCase(expected, []) });
       console.log(`${row.case_id}: エラー ${message}`);
     }
     await wait(WAIT_MS);
