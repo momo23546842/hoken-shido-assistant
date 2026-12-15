@@ -1,0 +1,2483 @@
+{
+  "modelId": "openai/gpt-oss-20b",
+  "summary": {
+    "expectedTotal": 55,
+    "found": 51,
+    "amountCorrect": 50,
+    "goalTypeCorrect": 51,
+    "extraTotal": 2
+  },
+  "errors": 0,
+  "results": [
+    {
+      "caseId": "C01",
+      "memo": "朝：食パン6枚切り1枚、コーヒー（ブラック）1杯／昼：牛丼 並1杯／夜：ご飯 茶碗1杯、焼き鮭1切れ、味噌汁1杯",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "食パン",
+          "replaceTo": null,
+          "amountText": "6枚切り1枚",
+          "count": 1,
+          "unit": "枚",
+          "meal": "朝",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "コーヒー（ブラック）",
+          "replaceTo": null,
+          "amountText": "1杯",
+          "count": 1,
+          "unit": "杯",
+          "meal": "朝",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "牛丼",
+          "replaceTo": null,
+          "amountText": "並1杯",
+          "count": 1,
+          "unit": "杯",
+          "meal": "昼",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ご飯",
+          "replaceTo": null,
+          "amountText": "茶碗1杯",
+          "count": 1,
+          "unit": "杯",
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "焼き鮭",
+          "replaceTo": null,
+          "amountText": "1切れ",
+          "count": 1,
+          "unit": "切れ",
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "味噌汁",
+          "replaceTo": null,
+          "amountText": "1杯",
+          "count": 1,
+          "unit": "杯",
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "食パン（6枚切り）",
+            "replace_to": "",
+            "amount_text": "1枚",
+            "count": 1,
+            "unit": "枚",
+            "meal": "朝",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "食パン",
+            "replaceTo": null,
+            "amountText": "6枚切り1枚",
+            "count": 1,
+            "unit": "枚",
+            "meal": "朝",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "コーヒー（ブラック）",
+            "replace_to": "",
+            "amount_text": "1杯",
+            "count": 1,
+            "unit": "杯",
+            "meal": "朝",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "コーヒー（ブラック）",
+            "replaceTo": null,
+            "amountText": "1杯",
+            "count": 1,
+            "unit": "杯",
+            "meal": "朝",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "牛丼（並）",
+            "replace_to": "",
+            "amount_text": "並1杯",
+            "count": 1,
+            "unit": "杯",
+            "meal": "昼",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "牛丼",
+            "replaceTo": null,
+            "amountText": "並1杯",
+            "count": 1,
+            "unit": "杯",
+            "meal": "昼",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ご飯",
+            "replace_to": "",
+            "amount_text": "茶碗1杯",
+            "count": 1,
+            "unit": "杯",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ご飯",
+            "replaceTo": null,
+            "amountText": "茶碗1杯",
+            "count": 1,
+            "unit": "杯",
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "焼き鮭",
+            "replace_to": "",
+            "amount_text": "1切れ",
+            "count": 1,
+            "unit": "切れ",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "焼き鮭",
+            "replaceTo": null,
+            "amountText": "1切れ",
+            "count": 1,
+            "unit": "切れ",
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "味噌汁",
+            "replace_to": "",
+            "amount_text": "1杯",
+            "count": 1,
+            "unit": "杯",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "味噌汁",
+            "replaceTo": null,
+            "amountText": "1杯",
+            "count": 1,
+            "unit": "杯",
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C02",
+      "memo": "夜 ご飯茶碗1杯＋おかわり1杯、から揚げ5個、ビール350ml缶1本",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ご飯",
+          "replaceTo": null,
+          "amountText": "ご飯茶碗1杯＋おかわり1杯",
+          "count": 2,
+          "unit": "杯",
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "から揚げ",
+          "replaceTo": null,
+          "amountText": "から揚げ5個",
+          "count": 5,
+          "unit": "個",
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ビール",
+          "replaceTo": null,
+          "amountText": "ビール350ml缶1本",
+          "count": 1,
+          "unit": "本",
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ご飯",
+            "replace_to": "",
+            "amount_text": "茶碗1杯＋おかわり1杯",
+            "count": 2,
+            "unit": "杯",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ご飯",
+            "replaceTo": null,
+            "amountText": "ご飯茶碗1杯＋おかわり1杯",
+            "count": 2,
+            "unit": "杯",
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "から揚げ",
+            "replace_to": "",
+            "amount_text": "5個",
+            "count": 5,
+            "unit": "個",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "から揚げ",
+            "replaceTo": null,
+            "amountText": "から揚げ5個",
+            "count": 5,
+            "unit": "個",
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ビール",
+            "replace_to": "",
+            "amount_text": "350ml缶1本",
+            "count": 1,
+            "unit": "本",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ビール",
+            "replaceTo": null,
+            "amountText": "ビール350ml缶1本",
+            "count": 1,
+            "unit": "本",
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C03",
+      "memo": "昼 ざるそば1枚、えび天2本のうち1本は残した／夜 ご飯少なめ茶碗1杯",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ざるそば",
+          "replaceTo": null,
+          "amountText": "1枚",
+          "count": 1,
+          "unit": "枚",
+          "meal": "昼",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "えび天",
+          "replaceTo": null,
+          "amountText": "1本",
+          "count": 1,
+          "unit": "本",
+          "meal": "昼",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ご飯",
+          "replaceTo": null,
+          "amountText": "少なめ茶碗1杯",
+          "count": 1,
+          "unit": "杯",
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ざるそば",
+            "replace_to": "",
+            "amount_text": "1枚",
+            "count": 1,
+            "unit": "枚",
+            "meal": "昼",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ざるそば",
+            "replaceTo": null,
+            "amountText": "1枚",
+            "count": 1,
+            "unit": "枚",
+            "meal": "昼",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "えび天",
+            "replace_to": "",
+            "amount_text": "1本（2本のうち1本残した）",
+            "count": 1,
+            "unit": "本",
+            "meal": "昼",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "えび天",
+            "replaceTo": null,
+            "amountText": "1本",
+            "count": 1,
+            "unit": "本",
+            "meal": "昼",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ご飯",
+            "replace_to": "",
+            "amount_text": "少なめ茶碗1杯",
+            "count": 1,
+            "unit": "杯",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ご飯",
+            "replaceTo": null,
+            "amountText": "少なめ茶碗1杯",
+            "count": 1,
+            "unit": "杯",
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C04",
+      "memo": "平日の朝はおにぎり2個（鮭・ツナマヨ）。週末の朝は食べない",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "鮭のおにぎり",
+          "replaceTo": null,
+          "amountText": "1個",
+          "count": 1,
+          "unit": "個",
+          "meal": "朝",
+          "frequency": "平日",
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ツナマヨのおにぎり",
+          "replaceTo": null,
+          "amountText": "1個",
+          "count": 1,
+          "unit": "個",
+          "meal": "朝",
+          "frequency": "平日",
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "おにぎり（鮭）",
+            "replace_to": "",
+            "amount_text": "1個",
+            "count": 1,
+            "unit": "個",
+            "meal": "朝",
+            "frequency": "平日"
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "鮭のおにぎり",
+            "replaceTo": null,
+            "amountText": "1個",
+            "count": 1,
+            "unit": "個",
+            "meal": "朝",
+            "frequency": "平日",
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "おにぎり（ツナマヨ）",
+            "replace_to": "",
+            "amount_text": "1個",
+            "count": 1,
+            "unit": "個",
+            "meal": "朝",
+            "frequency": "平日"
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ツナマヨのおにぎり",
+            "replaceTo": null,
+            "amountText": "1個",
+            "count": 1,
+            "unit": "個",
+            "meal": "朝",
+            "frequency": "平日",
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C05",
+      "memo": "ラーメンは最近やめた。昼は社食の定食（ご飯普通盛り、ハンバーグ、サラダ）",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "goal",
+          "goalType": "stop",
+          "name": "ラーメン",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": null,
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ご飯",
+          "replaceTo": null,
+          "amountText": "普通盛り",
+          "count": null,
+          "unit": null,
+          "meal": "昼",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ハンバーグ",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": "昼",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "サラダ",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": "昼",
+          "frequency": null,
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ご飯",
+            "replace_to": "",
+            "amount_text": "普通盛り",
+            "count": null,
+            "unit": "",
+            "meal": "昼",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ご飯",
+            "replaceTo": null,
+            "amountText": "普通盛り",
+            "count": null,
+            "unit": null,
+            "meal": "昼",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ハンバーグ",
+            "replace_to": "",
+            "amount_text": "量不明",
+            "count": null,
+            "unit": "",
+            "meal": "昼",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ハンバーグ",
+            "replaceTo": null,
+            "amountText": null,
+            "count": null,
+            "unit": null,
+            "meal": "昼",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "サラダ",
+            "replace_to": "",
+            "amount_text": "量不明",
+            "count": null,
+            "unit": "",
+            "meal": "昼",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "サラダ",
+            "replaceTo": null,
+            "amountText": null,
+            "count": null,
+            "unit": null,
+            "meal": "昼",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 1
+    },
+    {
+      "caseId": "C06",
+      "memo": "間食：毎日、コンビニのメロンパン1個と甘い缶コーヒー1本（185g缶）",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "コンビニのメロンパン",
+          "replaceTo": null,
+          "amountText": "1個",
+          "count": 1,
+          "unit": "個",
+          "meal": "間食",
+          "frequency": "毎日",
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "甘い缶コーヒー",
+          "replaceTo": null,
+          "amountText": "1本（185g缶）",
+          "count": 1,
+          "unit": "本",
+          "meal": "間食",
+          "frequency": "毎日",
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "メロンパン",
+            "replace_to": "",
+            "amount_text": "1個",
+            "count": 1,
+            "unit": "個",
+            "meal": "間食",
+            "frequency": "毎日"
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "コンビニのメロンパン",
+            "replaceTo": null,
+            "amountText": "1個",
+            "count": 1,
+            "unit": "個",
+            "meal": "間食",
+            "frequency": "毎日",
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "缶コーヒー（加糖）",
+            "replace_to": "",
+            "amount_text": "185g缶1本",
+            "count": 1,
+            "unit": "本",
+            "meal": "間食",
+            "frequency": "毎日"
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "甘い缶コーヒー",
+            "replaceTo": null,
+            "amountText": "1本（185g缶）",
+            "count": 1,
+            "unit": "本",
+            "meal": "間食",
+            "frequency": "毎日",
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C07",
+      "memo": "お酒：平日は缶ビール350mlを1本。週末はビール500ml缶2本と焼酎の水割り2杯",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "缶ビール350ml",
+          "replaceTo": null,
+          "amountText": "缶ビール350mlを1本",
+          "count": 1,
+          "unit": "本",
+          "meal": null,
+          "frequency": "平日",
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ビール500ml缶",
+          "replaceTo": null,
+          "amountText": "ビール500ml缶2本",
+          "count": 2,
+          "unit": "本",
+          "meal": null,
+          "frequency": "週末",
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "焼酎の水割り",
+          "replaceTo": null,
+          "amountText": "焼酎の水割り2杯",
+          "count": 2,
+          "unit": "杯",
+          "meal": null,
+          "frequency": "週末",
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ビール",
+            "replace_to": "",
+            "amount_text": "350ml缶1本",
+            "count": 1,
+            "unit": "本",
+            "meal": "夜",
+            "frequency": "平日"
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "缶ビール350ml",
+            "replaceTo": null,
+            "amountText": "缶ビール350mlを1本",
+            "count": 1,
+            "unit": "本",
+            "meal": null,
+            "frequency": "平日",
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ビール",
+            "replace_to": "",
+            "amount_text": "500ml缶2本",
+            "count": 2,
+            "unit": "本",
+            "meal": "夜",
+            "frequency": "週末"
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ビール500ml缶",
+            "replaceTo": null,
+            "amountText": "ビール500ml缶2本",
+            "count": 2,
+            "unit": "本",
+            "meal": null,
+            "frequency": "週末",
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "焼酎の水割り",
+            "replace_to": "",
+            "amount_text": "2杯",
+            "count": 2,
+            "unit": "杯",
+            "meal": "夜",
+            "frequency": "週末"
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "焼酎の水割り",
+            "replaceTo": null,
+            "amountText": "焼酎の水割り2杯",
+            "count": 2,
+            "unit": "杯",
+            "meal": null,
+            "frequency": "週末",
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C08",
+      "memo": "通勤で駅まで歩いて片道15分（平日）。休日はほとんど家にいる",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "exercise",
+          "status": "current",
+          "goalType": null,
+          "name": "駅まで歩く",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": null,
+          "frequency": "平日",
+          "minutes": 15
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "exercise",
+            "status": "current",
+            "name": "歩く（通勤）",
+            "minutes": 30,
+            "frequency": "平日"
+          },
+          "actual": {
+            "type": "exercise",
+            "status": "current",
+            "goalType": null,
+            "name": "駅まで歩く",
+            "replaceTo": null,
+            "amountText": null,
+            "count": null,
+            "unit": null,
+            "meal": null,
+            "frequency": "平日",
+            "minutes": 15
+          },
+          "found": true,
+          "amountCorrect": false,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C09",
+      "memo": "週1回テニス（ダブルス）を2時間。毎朝、犬の散歩を20分",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "exercise",
+          "status": "current",
+          "goalType": null,
+          "name": "テニス（ダブルス）",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": null,
+          "frequency": "週1回",
+          "minutes": 120
+        },
+        {
+          "type": "exercise",
+          "status": "current",
+          "goalType": null,
+          "name": "犬の散歩",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": null,
+          "frequency": "毎朝",
+          "minutes": 20
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "exercise",
+            "status": "current",
+            "name": "テニス（ダブルス）",
+            "minutes": 120,
+            "frequency": "週1回"
+          },
+          "actual": {
+            "type": "exercise",
+            "status": "current",
+            "goalType": null,
+            "name": "テニス（ダブルス）",
+            "replaceTo": null,
+            "amountText": null,
+            "count": null,
+            "unit": null,
+            "meal": null,
+            "frequency": "週1回",
+            "minutes": 120
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "exercise",
+            "status": "current",
+            "name": "犬の散歩",
+            "minutes": 20,
+            "frequency": "毎日"
+          },
+          "actual": {
+            "type": "exercise",
+            "status": "current",
+            "goalType": null,
+            "name": "犬の散歩",
+            "replaceTo": null,
+            "amountText": null,
+            "count": null,
+            "unit": null,
+            "meal": null,
+            "frequency": "毎朝",
+            "minutes": 20
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C10",
+      "memo": "今は運動していない。来週からジムでバイクを週2回30分こぐ予定",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "exercise",
+          "status": "goal",
+          "goalType": null,
+          "name": "バイク",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": null,
+          "frequency": "週2回",
+          "minutes": 30
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "exercise",
+            "status": "goal",
+            "name": "エアロバイク",
+            "minutes": 30,
+            "frequency": "週2回"
+          },
+          "actual": {
+            "type": "exercise",
+            "status": "goal",
+            "goalType": null,
+            "name": "バイク",
+            "replaceTo": null,
+            "amountText": null,
+            "count": null,
+            "unit": null,
+            "meal": null,
+            "frequency": "週2回",
+            "minutes": 30
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C11",
+      "memo": "朝×　昼 コンビニのり弁1＋カップみそ汁　夜 カレー大盛り",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "コンビニのり弁",
+          "replaceTo": null,
+          "amountText": "1",
+          "count": 1,
+          "unit": null,
+          "meal": "昼",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "カップみそ汁",
+          "replaceTo": null,
+          "amountText": "カップ",
+          "count": null,
+          "unit": "カップ",
+          "meal": "昼",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "カレー",
+          "replaceTo": null,
+          "amountText": "大盛り",
+          "count": null,
+          "unit": null,
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "のり弁",
+            "replace_to": "",
+            "amount_text": "1個",
+            "count": 1,
+            "unit": "個",
+            "meal": "昼",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "コンビニのり弁",
+            "replaceTo": null,
+            "amountText": "1",
+            "count": 1,
+            "unit": null,
+            "meal": "昼",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "みそ汁（カップ）",
+            "replace_to": "",
+            "amount_text": "量不明",
+            "count": null,
+            "unit": "",
+            "meal": "昼",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "カップみそ汁",
+            "replaceTo": null,
+            "amountText": "カップ",
+            "count": null,
+            "unit": "カップ",
+            "meal": "昼",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "カレーライス",
+            "replace_to": "",
+            "amount_text": "大盛り",
+            "count": null,
+            "unit": "",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "カレー",
+            "replaceTo": null,
+            "amountText": "大盛り",
+            "count": null,
+            "unit": null,
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C12",
+      "memo": "子どもの部活の送迎で忙しい。夜は家族4人で鍋（豚肉、白菜、豆腐）、締めのうどん1玉を4人で分けた。夕食後に30分ウォーキング、週3回",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "鍋",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "うどん",
+          "replaceTo": null,
+          "amountText": "1玉",
+          "count": 0.25,
+          "unit": "玉",
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "exercise",
+          "status": "current",
+          "goalType": null,
+          "name": "ウォーキング",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": null,
+          "frequency": "週3回",
+          "minutes": 30
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "豚肉（鍋）",
+            "replace_to": "",
+            "amount_text": "量不明",
+            "count": null,
+            "unit": "",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": null,
+          "found": false,
+          "amountCorrect": false,
+          "goalTypeCorrect": false
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "白菜（鍋）",
+            "replace_to": "",
+            "amount_text": "量不明",
+            "count": null,
+            "unit": "",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": null,
+          "found": false,
+          "amountCorrect": false,
+          "goalTypeCorrect": false
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "豆腐（鍋）",
+            "replace_to": "",
+            "amount_text": "量不明",
+            "count": null,
+            "unit": "",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": null,
+          "found": false,
+          "amountCorrect": false,
+          "goalTypeCorrect": false
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "うどん",
+            "replace_to": "",
+            "amount_text": "1玉を4人で分けた（1/4玉）",
+            "count": 0.25,
+            "unit": "玉",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "うどん",
+            "replaceTo": null,
+            "amountText": "1玉",
+            "count": 0.25,
+            "unit": "玉",
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "exercise",
+            "status": "current",
+            "name": "ウォーキング",
+            "minutes": 30,
+            "frequency": "週3回"
+          },
+          "actual": {
+            "type": "exercise",
+            "status": "current",
+            "goalType": null,
+            "name": "ウォーキング",
+            "replaceTo": null,
+            "amountText": null,
+            "count": null,
+            "unit": null,
+            "meal": null,
+            "frequency": "週3回",
+            "minutes": 30
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 1
+    },
+    {
+      "caseId": "C13",
+      "memo": "夕方 せんべい3枚、個包装のチョコ2個。職場でもらったクッキー1枚",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "せんべい",
+          "replaceTo": null,
+          "amountText": "3枚",
+          "count": 3,
+          "unit": "枚",
+          "meal": "間食",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "チョコ",
+          "replaceTo": null,
+          "amountText": "2個",
+          "count": 2,
+          "unit": "個",
+          "meal": "間食",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "クッキー",
+          "replaceTo": null,
+          "amountText": "1枚",
+          "count": 1,
+          "unit": "枚",
+          "meal": "間食",
+          "frequency": null,
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "せんべい",
+            "replace_to": "",
+            "amount_text": "3枚",
+            "count": 3,
+            "unit": "枚",
+            "meal": "間食",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "せんべい",
+            "replaceTo": null,
+            "amountText": "3枚",
+            "count": 3,
+            "unit": "枚",
+            "meal": "間食",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "チョコ（個包装）",
+            "replace_to": "",
+            "amount_text": "2個",
+            "count": 2,
+            "unit": "個",
+            "meal": "間食",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "チョコ",
+            "replaceTo": null,
+            "amountText": "2個",
+            "count": 2,
+            "unit": "個",
+            "meal": "間食",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "クッキー",
+            "replace_to": "",
+            "amount_text": "1枚",
+            "count": 1,
+            "unit": "枚",
+            "meal": "間食",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "クッキー",
+            "replaceTo": null,
+            "amountText": "1枚",
+            "count": 1,
+            "unit": "枚",
+            "meal": "間食",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C14",
+      "memo": "夜 とんかつ1枚、キャベツの千切り、ご飯 茶碗に軽く1杯。夫が残したから揚げ2個も食べた",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "とんかつ",
+          "replaceTo": null,
+          "amountText": "1枚",
+          "count": 1,
+          "unit": "枚",
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "キャベツの千切り",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ご飯",
+          "replaceTo": null,
+          "amountText": "茶碗に軽く1杯",
+          "count": 1,
+          "unit": "杯",
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "から揚げ",
+          "replaceTo": null,
+          "amountText": "2個",
+          "count": 2,
+          "unit": "個",
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "とんかつ",
+            "replace_to": "",
+            "amount_text": "1枚",
+            "count": 1,
+            "unit": "枚",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "とんかつ",
+            "replaceTo": null,
+            "amountText": "1枚",
+            "count": 1,
+            "unit": "枚",
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "キャベツ（千切り）",
+            "replace_to": "",
+            "amount_text": "量不明",
+            "count": null,
+            "unit": "",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "キャベツの千切り",
+            "replaceTo": null,
+            "amountText": null,
+            "count": null,
+            "unit": null,
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ご飯",
+            "replace_to": "",
+            "amount_text": "茶碗に軽く1杯",
+            "count": 1,
+            "unit": "杯",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ご飯",
+            "replaceTo": null,
+            "amountText": "茶碗に軽く1杯",
+            "count": 1,
+            "unit": "杯",
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "から揚げ",
+            "replace_to": "",
+            "amount_text": "2個",
+            "count": 2,
+            "unit": "個",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "から揚げ",
+            "replaceTo": null,
+            "amountText": "2個",
+            "count": 2,
+            "unit": "個",
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C15",
+      "memo": "昼 お弁当（ご飯、卵焼き2切れ、ウインナー3本、ミニトマト2個）",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ご飯",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": "昼",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "卵焼き",
+          "replaceTo": null,
+          "amountText": "2切れ",
+          "count": 2,
+          "unit": "切れ",
+          "meal": "昼",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ウインナー",
+          "replaceTo": null,
+          "amountText": "3本",
+          "count": 3,
+          "unit": "本",
+          "meal": "昼",
+          "frequency": null,
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ミニトマト",
+          "replaceTo": null,
+          "amountText": "2個",
+          "count": 2,
+          "unit": "個",
+          "meal": "昼",
+          "frequency": null,
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ご飯",
+            "replace_to": "",
+            "amount_text": "量不明",
+            "count": null,
+            "unit": "",
+            "meal": "昼",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ご飯",
+            "replaceTo": null,
+            "amountText": null,
+            "count": null,
+            "unit": null,
+            "meal": "昼",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "卵焼き",
+            "replace_to": "",
+            "amount_text": "2切れ",
+            "count": 2,
+            "unit": "切れ",
+            "meal": "昼",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "卵焼き",
+            "replaceTo": null,
+            "amountText": "2切れ",
+            "count": 2,
+            "unit": "切れ",
+            "meal": "昼",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ウインナー",
+            "replace_to": "",
+            "amount_text": "3本",
+            "count": 3,
+            "unit": "本",
+            "meal": "昼",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ウインナー",
+            "replaceTo": null,
+            "amountText": "3本",
+            "count": 3,
+            "unit": "本",
+            "meal": "昼",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ミニトマト",
+            "replace_to": "",
+            "amount_text": "2個",
+            "count": 2,
+            "unit": "個",
+            "meal": "昼",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ミニトマト",
+            "replaceTo": null,
+            "amountText": "2個",
+            "count": 2,
+            "unit": "個",
+            "meal": "昼",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C16",
+      "memo": "運動はしていない。パートへは自転車で片道10分、週4日。買い物は歩いて往復20分、週2回",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "exercise",
+          "status": "current",
+          "goalType": null,
+          "name": "自転車でパートへ",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": null,
+          "frequency": "週4日",
+          "minutes": 20
+        },
+        {
+          "type": "exercise",
+          "status": "current",
+          "goalType": null,
+          "name": "歩いて買い物",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": null,
+          "frequency": "週2回",
+          "minutes": 20
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "exercise",
+            "status": "current",
+            "name": "自転車（通勤）",
+            "minutes": 20,
+            "frequency": "週4回"
+          },
+          "actual": {
+            "type": "exercise",
+            "status": "current",
+            "goalType": null,
+            "name": "自転車でパートへ",
+            "replaceTo": null,
+            "amountText": null,
+            "count": null,
+            "unit": null,
+            "meal": null,
+            "frequency": "週4日",
+            "minutes": 20
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "exercise",
+            "status": "current",
+            "name": "買い物（歩く）",
+            "minutes": 20,
+            "frequency": "週2回"
+          },
+          "actual": {
+            "type": "exercise",
+            "status": "current",
+            "goalType": null,
+            "name": "歩いて買い物",
+            "replaceTo": null,
+            "amountText": null,
+            "count": null,
+            "unit": null,
+            "meal": null,
+            "frequency": "週2回",
+            "minutes": 20
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C17",
+      "memo": "夕方のお菓子は毎日。アイスは週1回くらいで1個",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "夕方のお菓子",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": null,
+          "frequency": "毎日",
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "アイス",
+          "replaceTo": null,
+          "amountText": "1個",
+          "count": 1,
+          "unit": "個",
+          "meal": null,
+          "frequency": "週1回くらい",
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "お菓子（種類不明）",
+            "replace_to": "",
+            "amount_text": "量不明",
+            "count": null,
+            "unit": "",
+            "meal": "間食",
+            "frequency": "毎日"
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "夕方のお菓子",
+            "replaceTo": null,
+            "amountText": null,
+            "count": null,
+            "unit": null,
+            "meal": null,
+            "frequency": "毎日",
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "アイスクリーム",
+            "replace_to": "",
+            "amount_text": "1個",
+            "count": 1,
+            "unit": "個",
+            "meal": "間食",
+            "frequency": "週1回"
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "アイス",
+            "replaceTo": null,
+            "amountText": "1個",
+            "count": 1,
+            "unit": "個",
+            "meal": null,
+            "frequency": "週1回くらい",
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C18",
+      "memo": "目標：夜のご飯のおかわりをやめる",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "goal",
+          "goalType": "stop",
+          "name": "ご飯",
+          "replaceTo": null,
+          "amountText": "おかわり",
+          "count": 1,
+          "unit": null,
+          "meal": "夜",
+          "frequency": null,
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "goal",
+            "goal_type": "stop",
+            "name": "ご飯（おかわり分）",
+            "replace_to": "",
+            "amount_text": "おかわり1杯",
+            "count": 1,
+            "unit": "杯",
+            "meal": "夜",
+            "frequency": ""
+          },
+          "actual": {
+            "type": "food",
+            "status": "goal",
+            "goalType": "stop",
+            "name": "ご飯",
+            "replaceTo": null,
+            "amountText": "おかわり",
+            "count": 1,
+            "unit": null,
+            "meal": "夜",
+            "frequency": null,
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C19",
+      "memo": "目標：甘い缶コーヒーを無糖に変える（毎日1本）",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "goal",
+          "goalType": "replace",
+          "name": "甘い缶コーヒー",
+          "replaceTo": "無糖",
+          "amountText": "毎日1本",
+          "count": 1,
+          "unit": "本",
+          "meal": null,
+          "frequency": "毎日",
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "goal",
+            "goal_type": "replace",
+            "name": "缶コーヒー（加糖）",
+            "replace_to": "缶コーヒー（無糖）",
+            "amount_text": "1本",
+            "count": 1,
+            "unit": "本",
+            "meal": "間食",
+            "frequency": "毎日"
+          },
+          "actual": {
+            "type": "food",
+            "status": "goal",
+            "goalType": "replace",
+            "name": "甘い缶コーヒー",
+            "replaceTo": "無糖",
+            "amountText": "毎日1本",
+            "count": 1,
+            "unit": "本",
+            "meal": null,
+            "frequency": "毎日",
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C20",
+      "memo": "目標：昼休みに15分歩く（週3回）",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "exercise",
+          "status": "goal",
+          "goalType": null,
+          "name": "歩く",
+          "replaceTo": null,
+          "amountText": null,
+          "count": null,
+          "unit": null,
+          "meal": null,
+          "frequency": "週3回",
+          "minutes": 15
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "exercise",
+            "status": "goal",
+            "name": "歩く（昼休み）",
+            "minutes": 15,
+            "frequency": "週3回"
+          },
+          "actual": {
+            "type": "exercise",
+            "status": "goal",
+            "goalType": null,
+            "name": "歩く",
+            "replaceTo": null,
+            "amountText": null,
+            "count": null,
+            "unit": null,
+            "meal": null,
+            "frequency": "週3回",
+            "minutes": 15
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C21",
+      "memo": "夜 ビール500ml缶2本（週末）。目標：週末のビールを1本にする",
+      "error": null,
+      "aiItems": [
+        {
+          "type": "food",
+          "status": "current",
+          "goalType": null,
+          "name": "ビール",
+          "replaceTo": null,
+          "amountText": "500ml缶2本",
+          "count": 2,
+          "unit": "本",
+          "meal": "夜",
+          "frequency": "週末",
+          "minutes": null
+        },
+        {
+          "type": "food",
+          "status": "goal",
+          "goalType": "stop",
+          "name": "ビール",
+          "replaceTo": null,
+          "amountText": "1本",
+          "count": 1,
+          "unit": "本",
+          "meal": "夜",
+          "frequency": "週末",
+          "minutes": null
+        }
+      ],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "ビール",
+            "replace_to": "",
+            "amount_text": "500ml缶2本",
+            "count": 2,
+            "unit": "本",
+            "meal": "夜",
+            "frequency": "週末"
+          },
+          "actual": {
+            "type": "food",
+            "status": "current",
+            "goalType": null,
+            "name": "ビール",
+            "replaceTo": null,
+            "amountText": "500ml缶2本",
+            "count": 2,
+            "unit": "本",
+            "meal": "夜",
+            "frequency": "週末",
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        },
+        {
+          "expected": {
+            "type": "food",
+            "status": "goal",
+            "goal_type": "stop",
+            "name": "ビール",
+            "replace_to": "",
+            "amount_text": "500ml缶1本（2本を1本に減らす分）",
+            "count": 1,
+            "unit": "本",
+            "meal": "夜",
+            "frequency": "週末"
+          },
+          "actual": {
+            "type": "food",
+            "status": "goal",
+            "goalType": "stop",
+            "name": "ビール",
+            "replaceTo": null,
+            "amountText": "1本",
+            "count": 1,
+            "unit": "本",
+            "meal": "夜",
+            "frequency": "週末",
+            "minutes": null
+          },
+          "found": true,
+          "amountCorrect": true,
+          "goalTypeCorrect": true
+        }
+      ],
+      "extraCount": 0
+    },
+    {
+      "caseId": "C22",
+      "memo": "間食のおせんべいを減らせるか相談。本人は今は難しいとのこと",
+      "error": null,
+      "aiItems": [],
+      "items": [
+        {
+          "expected": {
+            "type": "food",
+            "status": "current",
+            "goal_type": "",
+            "name": "おせんべい",
+            "replace_to": "",
+            "amount_text": "量不明",
+            "count": null,
+            "unit": "",
+            "meal": "間食",
+            "frequency": ""
+          },
+          "actual": null,
+          "found": false,
+          "amountCorrect": false,
+          "goalTypeCorrect": false
+        }
+      ],
+      "extraCount": 0
+    }
+  ]
+}
