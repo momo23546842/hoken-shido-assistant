@@ -59,6 +59,7 @@ Next.js の Route Handlers で作り、受け取るデータとAIの出力は Zo
 | --- | --- | --- | --- |
 | GET | `/api/foods?q=ことば` | 成分表の食品の候補を探す | 面談画面 |
 | GET | `/api/foods/{id}/portion-sizes` | その食品の目安量の一覧 | 面談画面 |
+| GET | `/api/dishes?q=ことば` | 料理の表の候補を探す | 面談画面 |
 | GET | `/api/activities?q=ことば` | メッツ表の活動の候補を探す | 面談画面 |
 
 ### 管理（管理者だけ）
@@ -69,3 +70,5 @@ Next.js の Route Handlers で作り、受け取るデータとAIの出力は Zo
 | PATCH / DELETE | `/api/admin/users/{id}` | パスワードの再設定・削除 | 管理 |
 | GET / POST | `/api/admin/portion-sizes` | 目安量の一覧・追加 | 管理 |
 | PATCH / DELETE | `/api/admin/portion-sizes/{id}` | 目安量の修正・削除 | 管理 |
+| GET / POST | `/api/admin/dishes` | 料理の一覧・追加 | 管理 |
+| PATCH / DELETE | `/api/admin/dishes/{id}` | 料理の修正・削除 | 管理 |
