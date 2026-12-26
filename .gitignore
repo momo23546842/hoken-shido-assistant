@@ -38,3 +38,6 @@ next-env.d.ts
 
 # 証明書の鍵
 *.pem
+
+# Prisma が自動で作るコード
+/lib/generated/
