@@ -57,3 +57,15 @@ git branch -d feature/xxx             # 使い終わったブランチを消す
 ## フォルダ構成
 
 Week 3 でプロジェクトを作るときに追記する。
+
+## 手元でデータベースを動かす
+
+Docker Desktop を起動してから、次のコマンドを実行する。
+
+```bash
+docker compose up -d     # データベースを起動する
+docker compose ps        # 動いているか確かめる
+docker compose down      # 止める（データは残る）
+```
+
+`.env` には、`.env.example` の項目に値を入れておく。
