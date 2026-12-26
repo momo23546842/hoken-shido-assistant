@@ -2,8 +2,9 @@
 // 表と列の名前は ER図にそろえ、コードの中では英語のキャメルケースで使う（@map / @@map）
 
 generator client {
-  provider = "prisma-client"
-  output   = "../lib/generated/prisma"
+  provider            = "prisma-client"
+  output              = "../lib/generated/prisma"
+  importFileExtension = "ts"
 }
 
 datasource db {
