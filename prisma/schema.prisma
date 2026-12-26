@@ -1,0 +1,122 @@
+// テーブルの設計図。ER図（docs/er.md）と同じ形にする
+// 表と列の名前は ER図にそろえ、コードの中では英語のキャメルケースで使う（@map / @@map）
+
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// 食品（日本食品標準成分表）
+model Food {
+  id                Int     @id @default(autoincrement())
+  foodCode          String  @unique @map("food_code")
+  name              String
+  energyKcalPer100g Decimal @map("energy_kcal_per_100g") @db.Decimal(7, 1)
+  source            String
+
+  portionSizes PortionSize[]
+  items        SessionItem[] @relation("ItemFood")
+  replaceItems SessionItem[] @relation("ItemReplaceFood")
+
+  @@map("foods")
+}
+
+// 目安量（「茶碗1杯＝何g」）
+model PortionSize {
+  id        Int     @id @default(autoincrement())
+  foodId    Int     @map("food_id")
+  label     String
+  grams     Decimal @db.Decimal(7, 1)
+  isDefault Boolean @default(false) @map("is_default")
+  source    String
+
+  food  Food          @relation(fields: [foodId], references: [id])
+  items SessionItem[]
+
+  @@map("portion_sizes")
+}
+
+// 料理（「カレーライス1人前＝何kcal」）
+model Dish {
+  id             Int     @id @default(autoincrement())
+  name           String
+  kcalPerServing Decimal @map("kcal_per_serving") @db.Decimal(7, 1)
+  source         String
+
+  items        SessionItem[] @relation("ItemDish")
+  replaceItems SessionItem[] @relation("ItemReplaceDish")
+
+  @@map("dishes")
+}
+
+// 活動（メッツ表）
+model Activity {
+  id           Int     @id @default(autoincrement())
+  activityCode String  @unique @map("activity_code")
+  name         String
+  mets         Decimal @db.Decimal(4, 1)
+  source       String
+
+  items SessionItem[]
+
+  @@map("activities")
+}
+
+// 作業中の面談（24時間で消す）
+// 担当者（user_id）は、ログイン（#46）を入れるときに足す
+model InterviewSession {
+  id         Int      @id @default(autoincrement())
+  memo       String   @default("")
+  weightKg   Decimal? @map("weight_kg") @db.Decimal(5, 1)
+  waistCm    Decimal? @map("waist_cm") @db.Decimal(5, 1)
+  periodDays Int      @default(90) @map("period_days")
+  soapS      String?  @map("soap_s")
+  soapO      String?  @map("soap_o")
+  soapA      String?  @map("soap_a")
+  soapP      String?  @map("soap_p")
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+  expiresAt  DateTime @map("expires_at")
+
+  items SessionItem[]
+
+  @@map("interview_sessions")
+}
+
+// 読み取った項目
+model SessionItem {
+  id            Int      @id @default(autoincrement())
+  sessionId     Int      @map("session_id")
+  kind          String // food / exercise
+  status        String // current（今） / goal（目標）
+  goalType      String?  @map("goal_type") // stop（やめる） / replace（置きかえる）
+  meal          String? // 朝 / 昼 / 夜 / 間食
+  rawText       String?  @map("raw_text")
+  foodId        Int?     @map("food_id")
+  portionSizeId Int?     @map("portion_size_id")
+  dishId        Int?     @map("dish_id")
+  quantity      Decimal? @db.Decimal(6, 2)
+  grams         Decimal? @db.Decimal(7, 1)
+  packageKcal   Decimal? @map("package_kcal") @db.Decimal(7, 1)
+  replaceFoodId Int?     @map("replace_food_id")
+  replaceDishId Int?     @map("replace_dish_id")
+  replaceGrams  Decimal? @map("replace_grams") @db.Decimal(7, 1)
+  activityId    Int?     @map("activity_id")
+  minutes       Int?
+  timesPerWeek  Decimal? @map("times_per_week") @db.Decimal(4, 1)
+
+  // 面談が消えたら、その項目も一緒に消す
+  session     InterviewSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  food        Food?            @relation("ItemFood", fields: [foodId], references: [id])
+  portionSize PortionSize?     @relation(fields: [portionSizeId], references: [id])
+  dish        Dish?            @relation("ItemDish", fields: [dishId], references: [id])
+  replaceFood Food?            @relation("ItemReplaceFood", fields: [replaceFoodId], references: [id])
+  replaceDish Dish?            @relation("ItemReplaceDish", fields: [replaceDishId], references: [id])
+  activity    Activity?        @relation(fields: [activityId], references: [id])
+
+  @@map("session_items")
+}
