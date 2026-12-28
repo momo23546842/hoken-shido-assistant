@@ -68,9 +68,9 @@ model Activity {
 }
 
 // 作業中の面談（24時間で消す）
-// 担当者（user_id）は、ログイン（#46）を入れるときに足す
 model InterviewSession {
   id         Int      @id @default(autoincrement())
+  userId     String   @map("user_id")
   memo       String   @default("")
   weightKg   Decimal? @map("weight_kg") @db.Decimal(5, 1)
   waistCm    Decimal? @map("waist_cm") @db.Decimal(5, 1)
@@ -83,6 +83,8 @@ model InterviewSession {
   updatedAt  DateTime @updatedAt @map("updated_at")
   expiresAt  DateTime @map("expires_at")
 
+  // 担当者が消えたら、その人の面談も一緒に消す
+  user  User          @relation(fields: [userId], references: [id], onDelete: Cascade)
   items SessionItem[]
 
   @@map("interview_sessions")
@@ -120,4 +122,88 @@ model SessionItem {
   activity    Activity?        @relation(fields: [activityId], references: [id])
 
   @@map("session_items")
+}
+
+// ---- ここから下は、ログイン（Better Auth）が使う表。形は Better Auth の決まりに合わせる ----
+
+// ログインする人
+model User {
+  id              String    @id
+  name            String
+  // Better Auth で必ず必要な欄。実在しないアドレス（〇〇.invalid）を自動で入れる
+  email           String    @unique
+  emailVerified   Boolean   @default(false) @map("email_verified")
+  image           String?
+  createdAt       DateTime  @default(now()) @map("created_at")
+  updatedAt       DateTime  @updatedAt @map("updated_at")
+  // username プラグイン：ログインID
+  username        String?   @unique
+  displayUsername String?   @map("display_username")
+  // admin プラグイン：役割（admin / staff）と利用停止
+  role            String?
+  banned          Boolean?  @default(false)
+  banReason       String?   @map("ban_reason")
+  banExpires      DateTime? @map("ban_expires")
+  // anonymous プラグイン：ゲストかどうか
+  isAnonymous     Boolean?  @default(false) @map("is_anonymous")
+
+  sessions          Session[]
+  accounts          Account[]
+  interviewSessions InterviewSession[]
+
+  @@map("users")
+}
+
+// ログインしている状態
+model Session {
+  id             String   @id
+  expiresAt      DateTime @map("expires_at")
+  token          String   @unique
+  createdAt      DateTime @default(now()) @map("created_at")
+  updatedAt      DateTime @updatedAt @map("updated_at")
+  ipAddress      String?  @map("ip_address")
+  userAgent      String?  @map("user_agent")
+  userId         String   @map("user_id")
+  // admin プラグイン：管理者が代わりにログインしたとき
+  impersonatedBy String?  @map("impersonated_by")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("sessions")
+}
+
+// ログインの方法と、パスワード（暗号化したもの）
+model Account {
+  id                    String    @id
+  accountId             String    @map("account_id")
+  providerId            String    @map("provider_id")
+  userId                String    @map("user_id")
+  accessToken           String?   @map("access_token")
+  refreshToken          String?   @map("refresh_token")
+  idToken               String?   @map("id_token")
+  accessTokenExpiresAt  DateTime? @map("access_token_expires_at")
+  refreshTokenExpiresAt DateTime? @map("refresh_token_expires_at")
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now()) @map("created_at")
+  updatedAt             DateTime  @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("accounts")
+}
+
+// Better Auth が確認のために使う表
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime @map("expires_at")
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+
+  @@index([identifier])
+  @@map("verifications")
 }
