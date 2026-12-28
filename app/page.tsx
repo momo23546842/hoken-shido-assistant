@@ -1,4 +1,5 @@
 import { headers } from "next/headers";
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Suspense } from "react";
 import { auth } from "@/lib/auth";
@@ -30,6 +31,13 @@ async function CurrentUser() {
   return (
     <div className="mt-4">
       <p>{who}としてログインしています</p>
+      {user.role === "admin" && (
+        <p className="mt-2">
+          <Link href="/admin" className="text-teal-700 underline">
+            管理画面へ
+          </Link>
+        </p>
+      )}
       <div className="mt-6">
         <LogoutButton />
       </div>

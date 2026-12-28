@@ -1,6 +1,6 @@
 // データベースにつなぐ Prisma の部品。アプリの中では、これを1つだけ使い回す
 import { PrismaPg } from "@prisma/adapter-pg";
-import { PrismaClient } from "@/lib/generated/prisma/client";
+import { PrismaClient } from "./generated/prisma/client.ts";
 
 function createPrismaClient() {
   const url = process.env.DATABASE_URL;
