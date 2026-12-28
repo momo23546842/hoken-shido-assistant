@@ -10,6 +10,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run --passWithNoTests",
     "eval:extraction": "node --env-file=.env scripts/eval-extraction.ts",
+    "admin:create": "node --env-file=.env scripts/create-admin.ts",
     "postinstall": "prisma generate"
   },
   "dependencies": {
