@@ -5,6 +5,10 @@ const nextConfig: NextConfig = {
   agentRules: false,
   cacheComponents: true,
   partialPrefetching: true,
+  // 本番でデータベースにつなぐための AWS の証明書を、公開するファイルに含める
+  outputFileTracingIncludes: {
+    "/*": ["./certs/**/*"],
+  },
   turbopack: {
     rules: {
       "*.css": {
