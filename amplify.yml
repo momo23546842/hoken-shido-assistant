@@ -1,0 +1,24 @@
+# AWS Amplify でのビルドのしかた
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        # package-lock.json のとおりにライブラリを入れる（Prisma のコードもここで作られる）
+        - npm ci
+    build:
+      commands:
+        # Amplify の画面で入れた値は、そのままでは動いているアプリに届かない。
+        # 使う値だけを .env.production に書き出して、アプリが読めるようにする（AWS の公式資料のやり方）
+        - env | grep -e ^DATABASE_URL= -e ^DATABASE_SSL_CA_PATH= -e ^BETTER_AUTH_SECRET= -e ^BETTER_AUTH_URL= -e ^LLM_API_KEY= >> .env.production
+        - npm run build
+  artifacts:
+    # Next.js がビルドした結果が入るフォルダ
+    baseDirectory: .next
+    files:
+      - "**/*"
+  cache:
+    # 2回目からのビルドを速くするため
+    paths:
+      - .next/cache/**/*
+      - node_modules/**/*
