@@ -38,6 +38,8 @@ next-env.d.ts
 
 # 証明書の鍵
 *.pem
+# AWS RDS の公開証明書（秘密ではない）だけはコミットする
+!certs/rds-*.pem
 
 # Prisma が自動で作るコード
 /lib/generated/
