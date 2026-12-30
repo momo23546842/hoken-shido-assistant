@@ -5,6 +5,7 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import { z } from "zod";
 import { PrismaClient } from "../lib/generated/prisma/client.ts";
 import { parseCsvWithHeader } from "../lib/eval/csv.ts";
+import { poolConfigFromEnv } from "../lib/db-config.ts";
 
 // dishes.csv の1行の形。外から読むデータなので Zod で確かめる
 const dishRowSchema = z.object({
@@ -15,11 +16,7 @@ const dishRowSchema = z.object({
 });
 
 async function main() {
-  const url = process.env.DATABASE_URL;
-  if (!url) {
-    throw new Error("DATABASE_URL が設定されていません（.env を確認してください）");
-  }
-  const prisma = new PrismaClient({ adapter: new PrismaPg({ connectionString: url }) });
+  const prisma = new PrismaClient({ adapter: new PrismaPg(poolConfigFromEnv()) });
 
   try {
     // 何度実行しても同じ料理が重ならないよう、表が空のときだけ入れる

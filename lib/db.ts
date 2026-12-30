@@ -1,13 +1,10 @@
 // データベースにつなぐ Prisma の部品。アプリの中では、これを1つだけ使い回す
 import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "./generated/prisma/client.ts";
+import { poolConfigFromEnv } from "./db-config.ts";
 
 function createPrismaClient() {
-  const url = process.env.DATABASE_URL;
-  if (!url) {
-    throw new Error("DATABASE_URL が設定されていません（.env を確認してください）");
-  }
-  return new PrismaClient({ adapter: new PrismaPg({ connectionString: url }) });
+  return new PrismaClient({ adapter: new PrismaPg(poolConfigFromEnv()) });
 }
 
 // 開発中は、ファイルを保存するたびにコードが読みこみ直される。
